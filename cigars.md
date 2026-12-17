@@ -1,4 +1,5 @@
 ---
+illustration: cigars
 layout: log
 title: The cigar journal
 section: Cigars

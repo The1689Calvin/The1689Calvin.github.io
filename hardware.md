@@ -1,4 +1,5 @@
 ---
+illustration: hardware
 layout: log
 theme: terminal
 section: Hardware

@@ -1,4 +1,5 @@
 ---
+illustration: scripture
 layout: default
 title: Why begin with Scripture?
 section: Theology

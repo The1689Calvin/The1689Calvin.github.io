@@ -1,4 +1,5 @@
 ---
+illustration: theology
 layout: log
 title: The study
 section: Theology

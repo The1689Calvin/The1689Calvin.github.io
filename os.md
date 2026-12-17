@@ -1,4 +1,5 @@
 ---
+illustration: os
 layout: log
 theme: terminal
 section: OS

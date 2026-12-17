@@ -1,4 +1,5 @@
 ---
+illustration: about
 layout: default
 title: About
 ---
